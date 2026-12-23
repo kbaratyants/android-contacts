@@ -1,4 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Контакты</string>
+    <string name="no_permission">Нет разрешения на чтение контактов</string>
+    <string name="grant_permission">Дать разрешение</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="no_contacts">Контакты не найдены</string>
+    <string name="load_failed">Не удалось загрузить контакты</string>
+    <string name="unnamed_contact">Без имени</string>
+    <string name="no_dialer">Нет приложения для звонков</string>
+    <plurals name="contacts_found">
+        <item quantity="one">Найден %d контакт</item>
+        <item quantity="few">Найдено %d контакта</item>
+        <item quantity="many">Найдено %d контактов</item>
+        <item quantity="other">Найдено %d контакта</item>
+    </plurals>
 </resources>

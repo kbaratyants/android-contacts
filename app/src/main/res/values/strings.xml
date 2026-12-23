@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Contacts</string>
+    <string name="no_permission">No permission to read contacts</string>
+    <string name="grant_permission">Grant permission</string>
+    <string name="open_settings">Open settings</string>
+    <string name="no_contacts">No contacts found</string>
+    <string name="load_failed">Failed to load contacts</string>
+    <string name="unnamed_contact">No name</string>
+    <string name="no_dialer">No app to make calls</string>
+    <plurals name="contacts_found">
+        <item quantity="one">%d contact found</item>
+        <item quantity="other">%d contacts found</item>
+    </plurals>
 </resources>
